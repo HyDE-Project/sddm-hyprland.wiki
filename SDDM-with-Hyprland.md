@@ -1,5 +1,3 @@
-# SDDM with Hyprland
-
 - SDDM wayland on Hyprland Compositor
 - HyDE's sddm wayland configuration
 
