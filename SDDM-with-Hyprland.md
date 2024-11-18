@@ -1,5 +1,7 @@
-- SDDM wayland on Hyprland Compositor
-- HyDE's sddm wayland configuration
+---
+title: SDDM with Hyprland
+description: SDDM wayland on Hyprland Compositor // HyDE's sddm wayland configuration
+---
 
 # Dependencies
 
